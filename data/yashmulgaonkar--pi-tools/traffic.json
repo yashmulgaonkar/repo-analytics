@@ -371,11 +371,15 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones_count_14d": 4,
   "clones_uniques_14d": 3,
-  "updated_at": "2026-12-03T19:33:15Z",
+  "updated_at": "2026-12-04T10:17:04Z",
   "views": {
     "2026-09-01": {
       "count": 0,
@@ -746,6 +750,10 @@
       "uniques": 0
     },
     "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
       "count": 0,
       "uniques": 0
     }

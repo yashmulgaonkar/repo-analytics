@@ -1,6 +1,6 @@
 {
-  "clones_all_time": 1475,
-  "clones_uniques_all_time": 667,
+  "clones_all_time": 1611,
+  "clones_uniques_all_time": 700,
   "commits_all_time": 303,
   "created_at": "2024-11-22T22:50:31Z",
   "description": "An open-source, ESP32-powered air quality monitor with an RGB ring, touchscreen, and comprehensive environmental sensors. Firmware installer: https://yashmulgaonkar.github.io/halo/",
@@ -11,7 +11,7 @@
   "open_issues_count": 2,
   "prs_opened_all_time": 39,
   "stargazers_count": 963,
-  "updated_at": "2026-12-03T19:33:08Z",
-  "views_all_time": 5257,
-  "views_uniques_all_time": 1951
+  "updated_at": "2026-12-04T10:16:59Z",
+  "views_all_time": 5324,
+  "views_uniques_all_time": 1985
 }
