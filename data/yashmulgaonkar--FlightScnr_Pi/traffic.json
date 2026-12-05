@@ -427,11 +427,15 @@
     "2026-12-03": {
       "count": 35,
       "uniques": 30
+    },
+    "2026-12-04": {
+      "count": 28,
+      "uniques": 21
     }
   },
-  "clones_count_14d": 590,
-  "clones_uniques_14d": 234,
-  "updated_at": "2026-12-05T01:53:50Z",
+  "clones_count_14d": 586,
+  "clones_uniques_14d": 232,
+  "updated_at": "2026-12-05T10:49:50Z",
   "views": {
     "2026-08-19": {
       "count": 603,
@@ -860,8 +864,12 @@
     "2026-12-03": {
       "count": 166,
       "uniques": 66
+    },
+    "2026-12-04": {
+      "count": 187,
+      "uniques": 61
     }
   },
-  "views_count_14d": 2286,
-  "views_uniques_14d": 736
+  "views_count_14d": 2341,
+  "views_uniques_14d": 743
 }

@@ -1,6 +1,6 @@
 {
-  "clones_all_time": 5944,
-  "clones_uniques_all_time": 2849,
+  "clones_all_time": 5972,
+  "clones_uniques_all_time": 2870,
   "commits_all_time": 682,
   "created_at": "2026-06-09T06:09:15Z",
   "description": "Desktop flight and marine radar: a real-time aircraft and marine vessel tracker powered by a Raspberry Pi and 4\" round screen.",
@@ -11,7 +11,7 @@
   "open_issues_count": 10,
   "prs_opened_all_time": 216,
   "stargazers_count": 691,
-  "updated_at": "2026-12-05T01:53:50Z",
-  "views_all_time": 42133,
-  "views_uniques_all_time": 16063
+  "updated_at": "2026-12-05T10:49:50Z",
+  "views_all_time": 42320,
+  "views_uniques_all_time": 16124
 }
