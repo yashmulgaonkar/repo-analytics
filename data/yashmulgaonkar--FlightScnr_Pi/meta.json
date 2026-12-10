@@ -1,7 +1,7 @@
 {
   "clones_all_time": 6063,
   "clones_uniques_all_time": 2936,
-  "commits_all_time": 689,
+  "commits_all_time": 691,
   "created_at": "2026-06-09T06:09:15Z",
   "description": "Desktop flight and marine radar: a real-time aircraft and marine vessel tracker powered by a Raspberry Pi and 4\" round screen.",
   "forks_count": 58,
@@ -9,9 +9,9 @@
   "html_url": "https://github.com/yashmulgaonkar/FlightScnr_Pi",
   "issues_opened_all_time": 87,
   "open_issues_count": 6,
-  "prs_opened_all_time": 218,
+  "prs_opened_all_time": 219,
   "stargazers_count": 693,
-  "updated_at": "2026-12-10T04:14:35Z",
+  "updated_at": "2026-12-10T19:52:07Z",
   "views_all_time": 42953,
   "views_uniques_all_time": 16389
 }
