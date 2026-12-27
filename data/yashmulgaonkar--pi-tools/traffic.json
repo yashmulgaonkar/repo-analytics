@@ -463,11 +463,15 @@
     "2026-12-25": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones_count_14d": 12,
   "clones_uniques_14d": 10,
-  "updated_at": "2026-12-27T01:37:15Z",
+  "updated_at": "2026-12-27T08:55:56Z",
   "views": {
     "2026-09-01": {
       "count": 0,
@@ -932,8 +936,12 @@
     "2026-12-25": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 0,
+      "uniques": 0
     }
   },
-  "views_count_14d": 15,
+  "views_count_14d": 12,
   "views_uniques_14d": 1
 }
